@@ -1,0 +1,12 @@
+# Beacon
+
+> Beacon is a complete, responsive Uivaro UI template with account, authentication, security and policy pages. Available for Next.js and React + Vite.
+
+Mode: public demo; no real account or infrastructure operations
+
+- [Documentation](https://beacon.manikanta.net/docs)
+- [Route catalog](https://beacon.manikanta.net/route-catalog.json)
+- [Privacy](https://beacon.manikanta.net/legal/privacy)
+- [Source](https://github.com/manikanta9176/uivaro-beacon)
+
+Start with AGENTS.md and template.manifest.json. Never place credentials in public configuration.

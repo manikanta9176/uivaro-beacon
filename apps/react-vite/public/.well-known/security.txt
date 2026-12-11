@@ -1,0 +1,5 @@
+Contact: https://github.com/manikanta9176/uivaro-beacon/security
+Expires: 2027-12-10T00:00:00Z
+Preferred-Languages: en
+Canonical: https://beacon.manikanta.net/.well-known/security.txt
+Policy: https://beacon.manikanta.net/security
