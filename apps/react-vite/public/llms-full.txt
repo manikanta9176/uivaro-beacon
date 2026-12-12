@@ -1,6 +1,6 @@
 # Beacon
 
-> Beacon is a complete, responsive Uivaro UI template with account, authentication, security and policy pages. Available for Next.js and React + Vite.
+> An operations dashboard with a horizontal command bar, deployment timeline, alerts and searchable runtime logs.
 
 Mode: public demo; no real account or infrastructure operations
 

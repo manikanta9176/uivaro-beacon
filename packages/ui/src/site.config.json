@@ -2,7 +2,7 @@
   "id": "beacon",
   "name": "Beacon",
   "tagline": "A clear signal. Every time",
-  "description": "Beacon is a complete, responsive Uivaro UI template with account, authentication, security and policy pages. Available for Next.js and React + Vite.",
+  "description": "An operations dashboard with a horizontal command bar, deployment timeline, alerts and searchable runtime logs.",
   "url": "https://beacon.manikanta.net",
   "repository": "https://github.com/manikanta9176/uivaro-beacon",
   "supportUrl": "https://github.com/manikanta9176/uivaro-beacon/issues",
